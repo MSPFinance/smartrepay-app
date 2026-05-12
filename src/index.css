@@ -1,0 +1,384 @@
+/* =========================
+   SMARTREPAY
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #008a4e;
+  --primary-dark: #006b3d;
+  --light-bg: #f3f5f4;
+  --card-bg: #ffffff;
+  --border: #dfe5e1;
+  --text: #1f2937;
+  --subtext: #6b7280;
+  --success-bg: #eaf7ef;
+  --danger: #dc2626;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--light-bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+/* =========================
+   Main App Wrapper
+========================= */
+
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  padding: 30px 15px 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* =========================
+   Branding
+========================= */
+
+.brand-title {
+  font-size: 64px;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.brand-subtitle {
+  color: var(--subtext);
+  margin-bottom: 30px;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* =========================
+   Cards
+========================= */
+
+.card {
+  width: 100%;
+  max-width: 700px;
+  background: var(--card-bg);
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  margin-bottom: 25px;
+}
+
+.card-title {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 25px;
+  color: var(--text);
+}
+
+/* =========================
+   Inputs
+========================= */
+
+.input {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: 1px solid #cfd6d1;
+  font-size: 18px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(0, 138, 78, 0.15);
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.button {
+  width: 100%;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 14px;
+  padding: 16px;
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.button:hover {
+  background: var(--primary-dark);
+}
+
+.button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* =========================
+   Payment Cards
+========================= */
+
+.payment-option {
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  background: #fff;
+}
+
+.payment-option:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.payment-option.selected {
+  border: 2px solid var(--primary);
+  background: #f0faf5;
+}
+
+.payment-title {
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.payment-amount {
+  text-align: center;
+  font-size: 28px;
+  color: var(--subtext);
+}
+
+/* =========================
+   Summary Box
+========================= */
+
+.summary-box {
+  background: var(--success-bg);
+  border-radius: 14px;
+  padding: 20px;
+  margin: 25px 0;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+/* =========================
+   Customer Info
+========================= */
+
+.customer-info {
+  text-align: center;
+  line-height: 1.8;
+  font-size: 24px;
+}
+
+.customer-name {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   Checkbox Section
+========================= */
+
+.checkbox-group {
+  margin: 25px 0;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.checkbox-item input {
+  margin-top: 5px;
+  transform: scale(1.2);
+}
+
+/* =========================
+   Success / Errors
+========================= */
+
+.error-message {
+  color: var(--danger);
+  text-align: center;
+  margin: 18px 0;
+  font-size: 20px;
+}
+
+.success-message {
+  color: var(--primary);
+  text-align: center;
+  margin: 18px 0;
+  font-size: 20px;
+}
+
+/* =========================
+   Campaign Banner
+========================= */
+
+.campaign-banner {
+  width: 100%;
+  max-width: 700px;
+  background: #ecfdf3;
+  border: 1px solid #93e2b4;
+  border-radius: 18px;
+  padding: 25px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.campaign-banner h3 {
+  color: var(--primary-dark);
+  margin-bottom: 10px;
+  font-size: 30px;
+}
+
+.campaign-banner p {
+  font-size: 18px;
+  color: #355b46;
+}
+
+/* =========================
+   Admin Dashboard
+========================= */
+
+.admin-header {
+  width: 100%;
+  max-width: 1400px;
+  margin-bottom: 20px;
+}
+
+.admin-title {
+  font-size: 48px;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+.admin-grid {
+  width: 100%;
+  max-width: 1400px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.metric-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.metric-card h4 {
+  color: var(--subtext);
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.metric-card h2 {
+  font-size: 36px;
+  color: var(--primary);
+}
+
+/* =========================
+   Tables
+========================= */
+
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 25px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: var(--primary);
+  color: white;
+  padding: 14px;
+  text-align: left;
+}
+
+td {
+  padding: 14px;
+  border-bottom: 1px solid #ececec;
+}
+
+tr:hover {
+  background: #f8faf9;
+}
+
+/* =========================
+   Hidden Admin Button
+========================= */
+
+.hidden-admin-button {
+  position: fixed;
+  bottom: 12px;
+  right: 12px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: rgba(0,0,0,0.08);
+  cursor: pointer;
+  z-index: 9999;
+}
+
+/* =========================
+   Mobile Responsive
+========================= */
+
+@media (max-width: 768px) {
+  .brand-title {
+    font-size: 42px;
+  }
+
+  .card {
+    padding: 25px;
+  }
+
+  .card-title {
+    font-size: 30px;
+  }
+
+  .payment-title {
+    font-size: 28px;
+  }
+
+  .payment-amount {
+    font-size: 22px;
+  }
+
+  .button {
+    font-size: 18px;
+  }
+
+  .customer-name {
+    font-size: 32px;
+  }
+}
